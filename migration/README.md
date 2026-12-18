@@ -59,13 +59,13 @@ classification remains deliberately unchanged. See INTERACTIVE_INVENTORY.md.
 
 ## Work that remains open
 
-| Issue | Remaining action                                                                                                                                                                                                                          |
-| ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| #8    | Record a durable backup location and independently verify a restore of files plus database. The owner reports a WordPress backup; that is not restore evidence.                                                                           |
-| #16   | Deploy and measure the old-domain 301 using the map above.                                                                                                                                                                                |
-| #17   | Analytics provisioning remains explicitly deferred by the owner. The current GTM container is the only remaining rebrand-checker finding.                                                                                                 |
-| #18   | An authorized FFC administrator must verify/add the current website service under existing WHMCS client #170; do not create a duplicate customer.                                                                                         |
-| #20   | Keep hosting/order #311 and the WordPress fallback until backup, redirect, mail and independent fallback-storage requirements are satisfied.                                                                                              |
+| Issue | Remaining action                                                                                                                                                |
+| ----- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| #8    | Record a durable backup location and independently verify a restore of files plus database. The owner reports a WordPress backup; that is not restore evidence. |
+| #16   | Deploy and measure the old-domain 301 using the map above.                                                                                                      |
+| #17   | Analytics provisioning remains explicitly deferred by the owner. The current GTM container is the only remaining rebrand-checker finding.                       |
+| #18   | An authorized FFC administrator must verify/add the current website service under existing WHMCS client #170; do not create a duplicate customer.               |
+| #20   | Keep hosting/order #311 and the WordPress fallback until backup, redirect, mail and independent fallback-storage requirements are satisfied.                    |
 
 The connected GitHub account has read-only access to the automation repository;
 this change does not deploy Cloudflare rules, modify WHMCS, touch mail, provision
