@@ -58,7 +58,12 @@ export function repairLinkedBoxes(name: string, html: string): string {
     )
     result = result.replace(
       /(<div class="et_pb_with_border et_pb_column[^"]*et_clickable[^"]*et-last-child")(>(?:(?!et_pb_column)[\s\S])*?PayPal_Logo)/g,
-      '$1 style="float:none;margin-inline:auto!important"$2'
+      '$1 style="float:none;margin-inline:auto!important;position:relative"$2'
+    )
+    // The whole box looks like a button, so all of it opens PayPal.
+    result = result.replace(
+      /(<div class="et_pb_with_border et_pb_column[^"]*et_clickable[^"]*et-last-child" style="[^"]*position:relative">)/g,
+      `$1<a href="${paypal}" ${newTab} tabindex="-1" aria-hidden="true" style="position:absolute;inset:0;z-index:1"></a>`
     )
     result = result.replace(
       /(<span class="et_pb_image_wrap et_pb_only_image_mode_wrap">)(<img\b[^>]*PayPal_Logo[^>]*>)(<\/span>)/g,
