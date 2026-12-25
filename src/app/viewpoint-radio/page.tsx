@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   ...pageMetadata({
     title: 'Viewpoint Radio | Viewpoint Ministries International',
     description:
-      'Viewpoint Radio Search This form has moved to email. We read every message. info@viewpointministriesinternational.org Select Category This form has moved…',
+      'Listen to Viewpoint Ministries Radio: Bible-based teaching, messages, sermons, songs and interviews, around the clock.',
     canonical: '/viewpoint-radio/',
   }),
   title: { absolute: 'Viewpoint Radio | Viewpoint Ministries International' },
