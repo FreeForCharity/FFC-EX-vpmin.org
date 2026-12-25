@@ -5,6 +5,7 @@ import { loadCloneContent as loadCapturedContent } from './clone-content'
 import { stripWordPressComments } from './clone-comments'
 import { repairCloneContent } from './clone-repairs'
 import { repairInteractiveContent } from './clone-interactive'
+import { repairLinkedBoxes } from './clone-links'
 import { repairLogoMarkup } from './clone-branding'
 import { applyOwnerContent } from './owner-content'
 import { applyNewsletterContent } from './newsletter-content'
@@ -15,16 +16,19 @@ export function loadCloneContent(name: string): string {
     name,
     applyNewsletterContent(
       name,
-      applyOwnerContent(
+      repairLinkedBoxes(
         name,
-        repairLogoMarkup(
-          repairInteractiveContent(
-            name,
-            repairCloneContent(
-              stripWordPressComments(
-                loadCapturedContent(name.startsWith('resources/page/') ? 'resources' : name)
-              ),
-              process.env.NEXT_PUBLIC_BASE_PATH || ''
+        applyOwnerContent(
+          name,
+          repairLogoMarkup(
+            repairInteractiveContent(
+              name,
+              repairCloneContent(
+                stripWordPressComments(
+                  loadCapturedContent(name.startsWith('resources/page/') ? 'resources' : name)
+                ),
+                process.env.NEXT_PUBLIC_BASE_PATH || ''
+              )
             )
           )
         )
