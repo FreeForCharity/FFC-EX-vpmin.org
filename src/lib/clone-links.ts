@@ -58,7 +58,7 @@ export function repairLinkedBoxes(name: string, html: string): string {
     )
     result = result.replace(
       /(<div class="et_pb_with_border et_pb_column[^"]*et_clickable[^"]*et-last-child")(>(?:(?!et_pb_column)[\s\S])*?PayPal_Logo)/g,
-      '$1 style="float:none;margin-inline:auto"$2'
+      '$1 style="float:none;margin-inline:auto!important"$2'
     )
     result = result.replace(
       /(<span class="et_pb_image_wrap et_pb_only_image_mode_wrap">)(<img\b[^>]*PayPal_Logo[^>]*>)(<\/span>)/g,
