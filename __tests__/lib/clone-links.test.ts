@@ -57,10 +57,12 @@ describe('links lost from clickable boxes', () => {
     const boxes = rendered(name).querySelectorAll('.et_pb_with_border.et_pb_column.et_clickable')
     expect(boxes).toHaveLength(1)
     const links = [...boxes[0].querySelectorAll('a')]
-    expect(links).toHaveLength(2)
+    expect(links).toHaveLength(3)
     links.forEach((link) => expect(link.getAttribute('href')).toBe(paypal))
+    expect(links[0].getAttribute('style')).toContain('position:absolute;inset:0')
     expect(links[0].getAttribute('aria-hidden')).toBe('true')
-    expect(links[1].textContent).toBe('PayPal')
+    expect(links[1].getAttribute('aria-hidden')).toBe('true')
+    expect(links[2].textContent).toBe('PayPal')
   })
 
   it('links the second tract picture and the contact address', () => {
